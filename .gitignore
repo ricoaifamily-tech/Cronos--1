@@ -1,0 +1,12 @@
+node_modules/
+dist/
+models/
+.playwright-cli/
+.env
+.env.*
+!.env.example
+.kronos-keys.json
+*.gguf
+*.onnx
+*.part
+.DS_Store

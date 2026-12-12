@@ -1,0 +1,8 @@
+{
+  "name": "AOX // KRONOS-0",
+  "description": "Autonomous verification-first engineering workbench running Qwen3-1.7B, Google Drive archive RAG, and a multi-model AI swarm in pure Node.js.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
